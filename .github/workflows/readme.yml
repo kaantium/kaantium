@@ -1,0 +1,30 @@
+# Reusable workflow: every KAANTIUM project repo calls this to re-render its README visuals.
+name: KAANTIUM README
+
+on:
+  workflow_call:
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          repository: kaantium/kaantium
+          path: _kaantium
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Render
+        run: python _kaantium/kit/kaantium.py .
+
+      - name: Commit
+        run: |
+          git config user.name "kaantium"
+          git config user.email "138272244+kaantium@users.noreply.github.com"
+          git add .github/readme/assets
+          git diff --cached --quiet || { git commit -m "readme: görseller yeniden üretildi"; git push; }

@@ -1,0 +1,41 @@
+{
+  "slots": 6,
+  "projects": [
+    {
+      "number": "02",
+      "symbol": "Uv",
+      "name": "UmutVar",
+      "group": "APP",
+      "repo": "kaantium/02-Umut-Var",
+      "tagline": "Yardım doğru kişiye, bir kez.",
+      "stack": "C# · WinForms · Access"
+    },
+    {
+      "number": "04",
+      "symbol": "Ft",
+      "name": "FlightTelemetry",
+      "group": "APP",
+      "repo": "kaantium/04-Flight-Telemetry",
+      "tagline": "Uçuş kaydını aç, aerodinamiği gör.",
+      "stack": "Python · Tkinter · Matplotlib"
+    },
+    {
+      "number": "11",
+      "symbol": "Lb",
+      "name": "LeiaBox",
+      "group": "HW",
+      "repo": "kaantium/11-Leia-Box",
+      "tagline": "Figürünü koy, hikâye başlasın.",
+      "stack": "ESP32 · RFID · DFPlayer"
+    },
+    {
+      "number": "12",
+      "symbol": "Ms",
+      "name": "MyStickerFolio",
+      "group": "WEB",
+      "repo": "kaantium/12-My-Stickerfolio",
+      "tagline": "Eksiğini gör, fazlanı takasla.",
+      "stack": "React · Vite · localStorage"
+    }
+  ]
+}

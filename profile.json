@@ -1,0 +1,39 @@
+{
+  "project": {
+    "name": "KAANTIUM",
+    "symbol": "Kt",
+    "number": "00",
+    "group": "KT",
+    "year": "2026",
+    "meta": "KAANTIUM — LABORATUVAR KAYDI",
+    "code": "KT-00",
+    "tagline": "Her proje bir element.",
+    "stack": "Donanım · Yapay Zekâ · XR · Uygulama · Web · Otomasyon",
+    "status": "SENTEZ SÜRÜYOR",
+    "pills": [
+      "TR"
+    ]
+  },
+  "sections": [
+    {
+      "id": "hakkinda",
+      "title": "Hakkında",
+      "en": "ABOUT"
+    },
+    {
+      "id": "tablo",
+      "title": "Periyodik Tablo",
+      "en": "PROJECTS"
+    },
+    {
+      "id": "arac",
+      "title": "Araç Seti",
+      "en": "TOOLKIT"
+    },
+    {
+      "id": "iletisim",
+      "title": "İletişim",
+      "en": "CONTACT"
+    }
+  ]
+}
